@@ -1,4 +1,4 @@
-# claude-skill-tse
+# agent-skill-tse
 
 A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill for Technical Support Engineers. Investigate user bug reports, identify root causes, and generate investigation reports with customer response drafts.
 
@@ -25,7 +25,7 @@ A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill for Techni
 ```bash
 mkdir -p ~/.claude/skills/tse
 curl -o ~/.claude/skills/tse/SKILL.md \
-  https://raw.githubusercontent.com/kazuooooo/claude-skill-tse/main/skills/tse/SKILL.md
+  https://raw.githubusercontent.com/kazuooooo/agent-skill-tse/main/skills/tse/SKILL.md
 ```
 
 ### As a project skill (available to project members)
@@ -33,7 +33,7 @@ curl -o ~/.claude/skills/tse/SKILL.md \
 ```bash
 mkdir -p .claude/skills/tse
 curl -o .claude/skills/tse/SKILL.md \
-  https://raw.githubusercontent.com/kazuooooo/claude-skill-tse/main/skills/tse/SKILL.md
+  https://raw.githubusercontent.com/kazuooooo/agent-skill-tse/main/skills/tse/SKILL.md
 git add .claude/skills/tse/SKILL.md
 git commit -m "Add TSE skill for Claude Code"
 ```
